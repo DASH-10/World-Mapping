@@ -1,0 +1,10 @@
+# Core data wrangling for the CSV dataset.
+pandas>=2.2
+# Numerical operations used in modeling and calculations.
+numpy>=2.1
+# Interactive map rendering (Leaflet wrapper).
+folium>=0.18
+# Plotting library (kept for any future charting use).
+matplotlib>=3.9
+# Machine learning models (KMeans, regressors).
+scikit-learn>=1.5
