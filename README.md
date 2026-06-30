@@ -1,5 +1,7 @@
 # World Map: Popular Attractions
 
+**What it does:** Turns a CSV into a shareable interactive HTML map with clustered markers, a heatmap layer, and location popups (Folium).
+
 ## Purpose (simple and clear)
 I built this project to turn `World.csv` into an interactive world map. The map
 highlights popular tourist attractions so a traveler can quickly spot the top
